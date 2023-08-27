@@ -1,0 +1,1 @@
+Made with 💖 by [Hamster45105](https://github.com/Hamster45105) - Disclaimer: This website is not made by or an official service of DuckDuckGo in any way!

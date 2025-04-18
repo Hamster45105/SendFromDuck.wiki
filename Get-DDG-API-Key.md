@@ -23,30 +23,4 @@ This source code for this is available at: [https://github.com/Hamster45105/ddge
 5. Copy the API authorization token value. That is your API key!
 
 # Third Option
-**NOTE:** This option requires using code from [this repo](https://codeberg.org/timedin/duckemail-token). It may break at any time. You have different options so read below carefully.
-
-## Use the online hosted version
-Visit [this website](https://www.timedin.net/tools/ddg-api-token/) and follow the instructions.
-
-## Running code yourself 
-If the online version doesn't work or you don’t want to use it, you can run the code yourself. After you run the code, just follow the simple instructions.
-
-### Easy One-Step
-
-`curl -sSL https://codeberg.org/timedin/duckemail-token/raw/branch/main/src/shell/create_token.sh | bash`
-
-### Alternatives
-
-#### Clone the repo and run the bash file
-
-`git clone https://codeberg.org/timedin/duckemail-token.git`
-
-`cd duckemail-token/src/shell`
-
-`bash create_token.sh`
-
-#### Manually download and run
-
-`wget https://codeberg.org/timedin/duckemail-token/raw/branch/main/src/shell/create_token.sh`
-
-`bash create_token.sh`
+**NOTE:** This option requires using code from [this repo](https://codeberg.org/timedin/duckemail-token). It may break at any time.

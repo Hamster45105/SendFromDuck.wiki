@@ -7,7 +7,7 @@ You can also use a [special login url](https://github.com/Hamster45105/SendFromD
 If someone got access to your API key, they would only be able to generate new private duck addresses, not see any of your personal information.
 
 # First Option (Recommended)
-Use my service provided [here](https://ddgemail-token.vercel.app/?callback=https%3A%2F%2Fhamster45105.github.io%2FSendFromDuck%2Fauth%3Fkey%3D__API_KEY__&app_name=Send%20From%20Duck)
+Use my service provided [here](https://ddgemail-token.vercel.app/)
 
 When you have gotten to the page with the API key, you can click the "Send to *Send From Duck*" button which will automatically import it to the generator. If it was a success, you will see a toast appear on the screen. It will automatically go away after 10 seconds.
 
